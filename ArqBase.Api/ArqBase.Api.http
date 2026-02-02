@@ -1,0 +1,6 @@
+@ArqBase.Api_HostAddress = http://localhost:5161
+
+GET {{ArqBase.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
