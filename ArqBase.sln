@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.2.11415.280 d18.0
+VisualStudioVersion = 18.2.11415.280
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArqBase.API", "ArqBase.API\ArqBase.API.csproj", "{2EAEF54B-889E-45CF-BC85-09F79C3008E4}"
 EndProject
@@ -10,6 +10,11 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArqBase.Domain", "ArqBase.Domain\ArqBase.Domain.csproj", "{163182C6-B890-417F-A332-70B8989FC074}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArqBase.Infrastructure", "ArqBase.Infrastructure\ArqBase.Infrastructure.csproj", "{620B37B1-6CD6-4AD9-9578-5406D6CA7F81}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{4DBF8BF0-333E-48C7-9982-6F7E4B5E1E03}"
+	ProjectSection(SolutionItems) = preProject
+		Readme.md = Readme.md
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
